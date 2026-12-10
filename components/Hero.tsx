@@ -1,4 +1,5 @@
 "use client";
+import VisitCounter from "./VisitCounter";
 import { motion } from "motion/react";
 import { useEffect, useState } from "react";
 import { profile } from "@/data/site";
