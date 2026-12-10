@@ -23,7 +23,8 @@ function Typed({ words }: { words: string[] }) {
 export default function Hero() {
   const [scatter, setScatter] = useState(false);
   return (
-    <div className="px-6 pb-8">
+    <div className="relative px-6 pb-8">
+  <VisitCounter />
       <div className="-mt-8 flex gap-5">
         <div className="relative shrink-0">
           <span className="absolute -top-9 left-0 whitespace-nowrap rounded-lg border border-line bg-card px-2.5 py-1 text-[10px] text-fg">
