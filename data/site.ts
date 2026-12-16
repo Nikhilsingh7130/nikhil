@@ -4,7 +4,7 @@ export const profile = {
   brand: "Nikhil",
   roles: ["Full Stack Developer", "Backend Enthusiast", "Problem Solver"],
   tagline: "CSE AIML student, KIET Group of Institutions",
-  avatar: "/avatar.svg",            // later: put avatar.jpg in /public and set "/avatar.jpg"
+  avatar: "/port_pfp_2.jpg",            // later: put avatar.jpg in /public and set "/avatar.jpg"
   banner: "",                        // optional: "/banner.jpg" replaces the built-in night-sky banner
   avatarCaption: "Fueled by chai and clean code",
   email: "nikhilsingh01042005@gmail.com",
